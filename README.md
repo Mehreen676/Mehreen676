@@ -6,9 +6,9 @@
 appointments with AI agents that answer questions and help with booking —
 even when your team is busy or offline.**
 
-![Available for freelance projects](https://img.shields.io/badge/Available%20for%20freelance%20projects-0B1226?style=for-the-badge)
-![Remote worldwide](https://img.shields.io/badge/Remote%20·%20Worldwide-0B1226?style=for-the-badge)
-![Pakistan](https://img.shields.io/badge/Pakistan-0B1226?style=for-the-badge)
+![Available for freelance projects](https://img.shields.io/badge/Available%20for%20freelance%20projects-20060F?style=for-the-badge)
+![Remote worldwide](https://img.shields.io/badge/Remote%20·%20Worldwide-20060F?style=for-the-badge)
+![Pakistan](https://img.shields.io/badge/Pakistan-20060F?style=for-the-badge)
 
 </div>
 
@@ -93,46 +93,46 @@ AI engineer.
 
 **Frontend**
 
-![Next.js](https://img.shields.io/badge/Next.js-0B1226?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0B1226?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1226?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1226?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1226?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Next.js](https://img.shields.io/badge/Next.js-20060F?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20060F?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-20060F?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-20060F?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-20060F?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 
 **Backend**
 
-![Node.js](https://img.shields.io/badge/Node.js-0B1226?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![Python](https://img.shields.io/badge/Python-0B1226?style=for-the-badge&logo=python&logoColor=FFD43B)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1226?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1226?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Express.js](https://img.shields.io/badge/Express.js-0B1226?style=for-the-badge&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-0B1226?style=for-the-badge&logo=prisma&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better%20Auth-0B1226?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-20060F?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
+![Python](https://img.shields.io/badge/Python-20060F?style=for-the-badge&logo=python&logoColor=FFD43B)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-20060F?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-20060F?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Express.js](https://img.shields.io/badge/Express.js-20060F?style=for-the-badge&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-20060F?style=for-the-badge&logo=prisma&logoColor=white)
+![Better Auth](https://img.shields.io/badge/Better%20Auth-20060F?style=for-the-badge)
 
 **AI & Automation**
 
-![AI Agents](https://img.shields.io/badge/AI%20Agents-141033?style=for-the-badge)
-![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-141033?style=for-the-badge)
-![LLM Integration](https://img.shields.io/badge/LLM%20Integration-141033?style=for-the-badge)
-![AI Automation](https://img.shields.io/badge/AI%20Automation-141033?style=for-the-badge)
-![Semantic Search](https://img.shields.io/badge/Semantic%20Search%20·%20pgvector-141033?style=for-the-badge)
-![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-141033?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-2E0A16?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-2E0A16?style=for-the-badge)
+![LLM Integration](https://img.shields.io/badge/LLM%20Integration-2E0A16?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI%20Automation-2E0A16?style=for-the-badge)
+![Semantic Search](https://img.shields.io/badge/Semantic%20Search%20·%20pgvector-2E0A16?style=for-the-badge)
+![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI%20Agents%20SDK-2E0A16?style=for-the-badge)
 
 **Database & Cloud**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-0B1226?style=for-the-badge&logo=postgresql&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-0B1226?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1%20·%20KV-0B1226?style=for-the-badge&logo=cloudflare&logoColor=F38020)
-![Durable Objects](https://img.shields.io/badge/Durable%20Objects-0B1226?style=for-the-badge)
-![Azure](https://img.shields.io/badge/Azure%20·%20AKS-0B1226?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1226?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20·%20Neon-20060F?style=for-the-badge&logo=postgresql&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-20060F?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1%20·%20KV-20060F?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Durable Objects](https://img.shields.io/badge/Durable%20Objects-20060F?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure%20·%20AKS-20060F?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-20060F?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
 
 **Tools**
 
-![Git](https://img.shields.io/badge/Git-0B1226?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0B1226?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0B1226?style=for-the-badge&logo=visualstudiocode&logoColor=2E9BFF)
-![Wrangler](https://img.shields.io/badge/Wrangler-0B1226?style=for-the-badge&logo=cloudflare&logoColor=F38020)
+![Git](https://img.shields.io/badge/Git-20060F?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-20060F?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-20060F?style=for-the-badge&logo=visualstudiocode&logoColor=D4AF37)
+![Wrangler](https://img.shields.io/badge/Wrangler-20060F?style=for-the-badge&logo=cloudflare&logoColor=F38020)
 
 ## How working with me looks
 
@@ -145,7 +145,7 @@ AI engineer.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=Mehreen676&hide_border=true&background=0B1226&ring=2E9BFF&fire=8B5CF6&currStreakLabel=7CC4FF&sideLabels=A9B6D3&dates=A9B6D3&currStreakNum=F4F7FF&sideNums=F4F7FF" alt="GitHub streak" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=Mehreen676&hide_border=true&background=20060F&ring=D4AF37&fire=C9CED6&currStreakLabel=F0D48A&sideLabels=D8CFC8&dates=D8CFC8&currStreakNum=F4F7FF&sideNums=F4F7FF" alt="GitHub streak" height="165"/>
 
 </div>
 
