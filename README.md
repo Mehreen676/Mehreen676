@@ -21,8 +21,8 @@ products — not demos that break, but working systems that are deployed,
 tested, and explained in simple words.
 
 - **Focus:** AI agents for businesses, MCP servers and MCP Apps, and SaaS-style web products
-- **Currently building:** MCP Apps for Pakistan's First FDE Hackathon — *Build and Sell MCP Apps* (Panaversity)
-- **Currently learning:** advanced agent architecture — durable state, workflows, and production security for MCP servers
+- **Recently completed:** all 21 steps of Pakistan's First FDE Hackathon — *Build and Sell MCP Apps* (Panaversity), submitted December 2026
+- **Currently building:** self-improving AI workers — *Build and Sell Self Improving AI Workers* (Panaversity Bootcamp 3)
 - **Open to:** freelance projects and remote roles in AI engineering and full-stack development
 
 ## Hire me for
@@ -40,14 +40,18 @@ tested, and explained in simple words.
 ### [learn-mcp](https://github.com/Mehreen676/learn-mcp) — Remote MCP Server & MCP Apps
 
 A production-style remote MCP server for a fictional client, "Stockroom",
-built and deployed step by step (Steps 00–11) for Pakistan's First FDE
-Hackathon and tested live inside both **Claude and ChatGPT**.
+built and deployed across all 21 steps of Pakistan's First FDE Hackathon
+(*Build and Sell MCP Apps*, Panaversity) and tested live inside
+**Claude, Claude Desktop and ChatGPT** — manual evals **30/30** and **28/28**.
 
-- Authenticated, multi-tenant tools — each company sees only its own data
-- Semantic search over company policies and products (pgvector embeddings)
-- Interactive MCP App widgets — charts and product cards inside the AI chat
-- Per-user draft orders with durable state, rate limiting, and scheduled alarms
+- Authenticated, multi-tenant tools with strict company data isolation (forced Row-Level Security)
+- Semantic search over company policies and products (pgvector embeddings), with citations and honest "not found" answers
+- Interactive MCP App widgets — dashboards, stock tables and purchase-order cards inside the AI chat
+- Durable workflows, scheduled alarms, rate limiting, audit logging and sealed confirmations for dangerous actions
+- Stripe billing with plan limits, tested end-to-end with a sandbox purchase
+- Shaped by a real client interview: low-stock alerts before stock runs out
 - **Stack:** TypeScript · Cloudflare Workers · Durable Objects · D1 · KV · Neon Postgres · Better Auth
+
 
 ### [python-exam-prep-ai](https://github.com/Mehreen676/python-exam-prep-ai) — AI Study Companion
 
@@ -145,7 +149,9 @@ AI engineer.
 
 <div align="center">
 
+
 <img src="https://streak-stats.demolab.com/?user=Mehreen676&hide_border=true&background=20060F&ring=D4AF37&fire=C9CED6&currStreakLabel=F0D48A&sideLabels=D8CFC8&dates=D8CFC8&currStreakNum=F4F7FF&sideNums=F4F7FF" alt="GitHub streak" height="165"/>
+
 
 </div>
 
