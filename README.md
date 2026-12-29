@@ -6,6 +6,8 @@
 appointments with AI agents that answer questions and help with booking —
 even when your team is busy or offline.**
 
+🏆 **945/1000 — Pakistan's First FDE Hackathon, "Build and Sell MCP Apps" (Panaversity)**, board-graded across all 21 build steps.
+
 ![Available for freelance projects](https://img.shields.io/badge/Available%20for%20freelance%20projects-20060F?style=for-the-badge)
 ![Remote worldwide](https://img.shields.io/badge/Remote%20·%20Worldwide-20060F?style=for-the-badge)
 ![Pakistan](https://img.shields.io/badge/Pakistan-20060F?style=for-the-badge)
@@ -21,8 +23,8 @@ products — not demos that break, but working systems that are deployed,
 tested, and explained in simple words.
 
 - **Focus:** AI agents for businesses, MCP servers and MCP Apps, and SaaS-style web products
-- **Recently completed:** all 21 steps of Pakistan's First FDE Hackathon — *Build and Sell MCP Apps* (Panaversity), submitted December 2026
-- **Currently building:** self-improving AI workers — *Build and Sell Self Improving AI Workers* (Panaversity Bootcamp 3)
+- **Recently completed:** all 21 steps of Pakistan's First FDE Hackathon — *Build and Sell MCP Apps* (Panaversity), submitted December 2026 and **board-graded 945/1000**
+- **Currently building:** Ledger Desk in Founder Academy Part I (Panaversity) — an AI-native venture, built step by step with evidence at every step
 - **Open to:** freelance projects and remote roles in AI engineering and full-stack development
 
 ## Hire me for
@@ -42,7 +44,7 @@ tested, and explained in simple words.
 A production-style remote MCP server for a fictional client, "Stockroom",
 built and deployed across all 21 steps of Pakistan's First FDE Hackathon
 (*Build and Sell MCP Apps*, Panaversity) and tested live inside
-**Claude, Claude Desktop and ChatGPT** — manual evals **30/30** and **28/28**.
+**Claude, Claude Desktop and ChatGPT** — manual evals **30/30** and **28/28**. **Board-graded 945/1000**; the board re-ran the tests itself (72/72, 222/222 and 243/243 passing), with no copied work and no secrets in history.
 
 - Authenticated, multi-tenant tools with strict company data isolation (forced Row-Level Security)
 - Semantic search over company policies and products (pgvector embeddings), with citations and honest "not found" answers
